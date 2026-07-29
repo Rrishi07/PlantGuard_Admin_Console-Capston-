@@ -1,0 +1,145 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap");
+
+/* =========================================
+   BASIC RESET
+========================================= */
+
+:root {
+  font-family: "Inter", Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* =========================================
+   TREATMENT LANGUAGE SECTIONS
+========================================= */
+
+.treatment-language-title {
+  grid-column: 1 / -1;
+  margin-top: 6px;
+  padding: 12px 14px;
+  border: 1px solid #c8dee9;
+  border-left: 4px solid #25b978;
+  border-radius: 8px;
+  background: #edf7fc;
+}
+
+.treatment-language-title h3 {
+  margin: 0 0 4px;
+  color: #17324a;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.treatment-language-title p {
+  margin: 0;
+  color: #617d94;
+  font-family: "Inter", sans-serif;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* English fields */
+
+.treatment-english-field,
+.treatment-english-field input,
+.treatment-english-field textarea {
+  font-family: "Inter", Arial, sans-serif;
+}
+
+/* Nepali fields */
+
+.treatment-nepali-field,
+.treatment-nepali-field input,
+.treatment-nepali-field textarea {
+  font-family: "Noto Sans Devanagari", sans-serif;
+}
+
+.treatment-nepali-field input,
+.treatment-nepali-field textarea {
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+/* Language label and badge */
+
+.language-field-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.language-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 7px;
+  border-radius: 999px;
+  color: #23658e;
+  background: #dceffa;
+  font-family: "Inter", sans-serif;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.language-badge-nepali {
+  color: #13724d;
+  background: #d9f3e7;
+}
+
+/* =========================================
+   RESPONSIVE TREATMENT FORM
+========================================= */
+
+@media (max-width: 700px) {
+  .treatment-modal .modal-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .treatment-language-title,
+  .full-width-field {
+    grid-column: auto;
+  }
+}
