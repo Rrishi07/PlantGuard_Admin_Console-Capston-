@@ -21,7 +21,7 @@ import {
 } from "../services/api";
 
 function FarmerDetailsPage() {
-  const { userId } = useParams();
+  const { id: userId } = useParams();
   const navigate = useNavigate();
   const { showToast } = useToast();
 
@@ -280,7 +280,7 @@ function FarmerDetailsPage() {
               <strong>
                 {farmer.language_pref
                   ? farmer.language_pref.toUpperCase()
-                  : "Not provided by backend"}
+                  : "N/A"}
               </strong>
             </div>
 
@@ -291,7 +291,7 @@ function FarmerDetailsPage() {
                   ? new Date(
                       farmer.created_at
                     ).toLocaleDateString()
-                  : "Not provided by backend"}
+                  : "N/A"}
               </strong>
             </div>
           </div>
